@@ -1,4 +1,4 @@
-name: RDP
+name: Gta5
 on:
   workflow_dispatch:
 jobs:
@@ -91,7 +91,7 @@ jobs:
           Write-Host "`n=== RDP ACCESS ==="
           Write-Host "Address: $env:TAILSCALE_IP"
           Write-Host "Username: RDP"
-          Write-Host "Password: $(echo$env:RDP_CREDS)"
+          Write-Host "Password: $(echo$env:tunar@123tunar@123)"
           Write-Host "==================`n"
           # Keep runner active indefinitely (or until manually cancelled)
           while ($true) {
